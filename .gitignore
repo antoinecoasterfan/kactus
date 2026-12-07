@@ -1,0 +1,9 @@
+# Secrets en clair : jamais dans un dépôt public
+*.env
+.env*
+*secret*.local.yaml
+*.key
+*.pem
+# Rapports et fichiers temporaires
+*.log
+*.tmp
