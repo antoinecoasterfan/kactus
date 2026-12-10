@@ -1,4 +1,4 @@
-# kactus-iac
+# kactus
 
 Infrastructure as Code du projet Kactus : déploiement GitOps (Argo CD) de WordPress et de sa base
 sur un cluster Minikube local. Ce dépôt est la source unique de vérité : aucun changement manuel
